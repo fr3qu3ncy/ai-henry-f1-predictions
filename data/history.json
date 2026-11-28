@@ -166,6 +166,90 @@
             "episode_title": "Qatar's Championship Showdown",
             "generated_at": "2026-11-27 22:19"
           }
+        },
+        "post-qualifying": {
+          "type": "post-qualifying",
+          "date": "2026-11-29",
+          "generated_at": "2026-11-28 21:56 ",
+          "predictions": [
+            {
+              "position": 1,
+              "driver": "George Russell",
+              "team": "Mercedes-AMG PETRONAS F1 Team",
+              "confidence": "high",
+              "reasoning": "Pole sitter, Mercedes qualifying dominance and strong recent form"
+            },
+            {
+              "position": 2,
+              "driver": "Kimi Antonelli",
+              "team": "Mercedes-AMG PETRONAS F1 Team",
+              "confidence": "high",
+              "reasoning": "Champion, Mercedes strength, starts P2 and consistent"
+            },
+            {
+              "position": 3,
+              "driver": "Lando Norris",
+              "team": "McLaren Mastercard F1 Team",
+              "confidence": "medium",
+              "reasoning": "Starts P3, McLaren in form, recent wins and overtaking"
+            },
+            {
+              "position": 4,
+              "driver": "Oscar Piastri",
+              "team": "McLaren Mastercard F1 Team",
+              "confidence": "medium",
+              "reasoning": "Starts P4, Qatar history strong, McLaren package"
+            },
+            {
+              "position": 5,
+              "driver": "Max Verstappen",
+              "team": "Oracle Red Bull Racing",
+              "confidence": "medium",
+              "reasoning": "Historic Qatar form and recent wins can lift from P6"
+            },
+            {
+              "position": 6,
+              "driver": "Isack Hadjar",
+              "team": "Oracle Red Bull Racing",
+              "confidence": "medium",
+              "reasoning": "Starts P5, Red Bull second car, recent podium capability"
+            },
+            {
+              "position": 7,
+              "driver": "Charles Leclerc",
+              "team": "Scuderia Ferrari HP",
+              "confidence": "medium",
+              "reasoning": "Starts P7, Ferrari pace and Qatar best P2 possible"
+            },
+            {
+              "position": 8,
+              "driver": "Arvid Lindblad",
+              "team": "Visa Cash App Racing Bulls F1 Team",
+              "confidence": "low",
+              "reasoning": "Starts P8, consistent points finish for Racing Bulls"
+            },
+            {
+              "position": 9,
+              "driver": "Lewis Hamilton",
+              "team": "Scuderia Ferrari HP",
+              "confidence": "low",
+              "reasoning": "Starts P9, Ferrari car but Qatar history weak and issues"
+            },
+            {
+              "position": 10,
+              "driver": "Liam Lawson",
+              "team": "Visa Cash App Racing Bulls F1 Team",
+              "confidence": "low",
+              "reasoning": "Starts P10, regular top-10 and strong race pace"
+            }
+          ],
+          "race_name": "Formula 1 Qatar Airways Qatar Grand Prix 2026",
+          "podcast": {
+            "path": "podcasts/2026-11-29_post-qualifying.mp3",
+            "duration": 201,
+            "episode_title": "Qatar Pole Power",
+            "generated_at": "2026-11-28 22:12"
+          }
         }
       },
       "standings": [
@@ -242,7 +326,8 @@
       ],
       "prediction_types": [
         "early",
-        "pre-practice"
+        "pre-practice",
+        "post-qualifying"
       ]
     },
     {
