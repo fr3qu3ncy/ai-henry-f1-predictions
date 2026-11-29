@@ -250,6 +250,84 @@
             "episode_title": "Qatar Pole Chase",
             "generated_at": "2026-11-29 17:11"
           }
+        },
+        "pre-qualifying": {
+          "type": "pre-qualifying",
+          "date": "2026-11-29",
+          "generated_at": "2026-11-29 23:24 ",
+          "predictions": [
+            {
+              "position": 1,
+              "driver": "Kimi Antonelli",
+              "team": "Mercedes",
+              "confidence": "high",
+              "reasoning": "Fastest in all practice and championship leader"
+            },
+            {
+              "position": 2,
+              "driver": "George Russell",
+              "team": "Mercedes",
+              "confidence": "high",
+              "reasoning": "Second-fastest car and strong recent results"
+            },
+            {
+              "position": 3,
+              "driver": "Max Verstappen",
+              "team": "Red Bull",
+              "confidence": "high",
+              "reasoning": "Strong at Qatar historically and quick in P3"
+            },
+            {
+              "position": 4,
+              "driver": "Isack Hadjar",
+              "team": "Red Bull",
+              "confidence": "medium",
+              "reasoning": "Consistent top-10 form and strong practice pace"
+            },
+            {
+              "position": 5,
+              "driver": "Charles Leclerc",
+              "team": "Ferrari",
+              "confidence": "medium",
+              "reasoning": "Good Qatar history and competitive P3 pace"
+            },
+            {
+              "position": 6,
+              "driver": "Lando Norris",
+              "team": "McLaren",
+              "confidence": "medium",
+              "reasoning": "Strong season and quick in P2/P3"
+            },
+            {
+              "position": 7,
+              "driver": "Oscar Piastri",
+              "team": "McLaren",
+              "confidence": "medium",
+              "reasoning": "Good Qatar history and consistent McLaren pace"
+            },
+            {
+              "position": 8,
+              "driver": "Lewis Hamilton",
+              "team": "Ferrari",
+              "confidence": "medium",
+              "reasoning": "Strong recent top-10 finishes and solid P3"
+            },
+            {
+              "position": 9,
+              "driver": "Liam Lawson",
+              "team": "Racing Bulls",
+              "confidence": "low",
+              "reasoning": "Consistent top-10 results and P3 P10 pace"
+            },
+            {
+              "position": 10,
+              "driver": "Arvid Lindblad",
+              "team": "Racing Bulls",
+              "confidence": "low",
+              "reasoning": "Strong P3 P8 and frequent recent top-10 finishes"
+            }
+          ],
+          "race_name": "Formula 1 Qatar Airways Qatar Grand Prix 2026"
         }
       },
       "standings": [
@@ -327,7 +405,8 @@
       "prediction_types": [
         "early",
         "pre-practice",
-        "post-qualifying"
+        "post-qualifying",
+        "pre-qualifying"
       ]
     },
     {
