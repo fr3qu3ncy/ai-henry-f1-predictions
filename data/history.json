@@ -159,7 +159,13 @@
               "reasoning": "10th in standings, recent P5 and Alpine mid-pack potential here."
             }
           ],
-          "race_name": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026"
+          "race_name": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026",
+          "podcast": {
+            "path": "podcasts/2026-12-06_pre-practice.mp3",
+            "duration": 182,
+            "episode_title": "Abu Dhabi Decider",
+            "generated_at": "2026-12-03 17:27"
+          }
         }
       },
       "standings": [
