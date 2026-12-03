@@ -82,6 +82,90 @@
             }
           ],
           "race_name": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026"
+        },
+        "pre-practice": {
+          "type": "pre-practice",
+          "date": "2026-12-06",
+          "generated_at": "2026-12-03 09:49 ",
+          "predictions": [
+            {
+              "position": 1,
+              "driver": "Kimi Antonelli",
+              "team": "Mercedes",
+              "confidence": "high",
+              "reasoning": "Championship leader, won Qatar, dominant Mercedes pace"
+            },
+            {
+              "position": 2,
+              "driver": "Max Verstappen",
+              "team": "Red Bull",
+              "confidence": "high",
+              "reasoning": "Abu Dhabi specialist, recent wins and top form"
+            },
+            {
+              "position": 3,
+              "driver": "Lando Norris",
+              "team": "Mclaren",
+              "confidence": "high",
+              "reasoning": "Strong Abu Dhabi history, McLaren in top form"
+            },
+            {
+              "position": 4,
+              "driver": "George Russell",
+              "team": "Mercedes",
+              "confidence": "medium",
+              "reasoning": "Fast Mercedes but recent bad luck; Abu Dhabi podium history"
+            },
+            {
+              "position": 5,
+              "driver": "Charles Leclerc",
+              "team": "Ferrari",
+              "confidence": "medium",
+              "reasoning": "Abu Dhabi podium history, Ferrari strong but recent issues"
+            },
+            {
+              "position": 6,
+              "driver": "Lewis Hamilton",
+              "team": "Ferrari",
+              "confidence": "medium",
+              "reasoning": "Points-scoring Ferrari form, championship pressure"
+            },
+            {
+              "position": 7,
+              "driver": "Oscar Piastri",
+              "team": "Mclaren",
+              "confidence": "medium",
+              "reasoning": "Consistent McLaren, recent podiums and Abu Dhabi P2"
+            },
+            {
+              "position": 8,
+              "driver": "Isack Hadjar",
+              "team": "Red Bull",
+              "confidence": "medium",
+              "reasoning": "Red Bull second car, strong points and mid-race speed"
+            },
+            {
+              "position": 9,
+              "driver": "Liam Lawson",
+              "team": "Racing Bulls",
+              "confidence": "low",
+              "reasoning": "Racing Bulls points form, recent top-10 consistency"
+            },
+            {
+              "position": 10,
+              "driver": "Pierre Gasly",
+              "team": "Alpine",
+              "confidence": "low",
+              "reasoning": "Alpine recent Vegas P5, consistent points scorer"
+            }
+          ],
+          "race_name": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026",
+          "podcast": {
+            "path": "podcasts/2026-12-06_pre-practice.mp3",
+            "duration": 229,
+            "episode_title": "Abu Dhabi Finale",
+            "generated_at": "2026-12-03 10:09"
+          }
         }
       },
       "standings": [
@@ -157,7 +241,8 @@
         }
       ],
       "prediction_types": [
-        "early"
+        "early",
+        "pre-practice"
       ]
     },
     {
