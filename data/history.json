@@ -86,85 +86,85 @@
         "pre-practice": {
           "type": "pre-practice",
           "date": "2026-12-06",
-          "generated_at": "2026-12-03 14:37 ",
+          "generated_at": "2026-12-04 22:20 ",
           "predictions": [
             {
               "position": 1,
-              "driver": "Kimi Antonelli",
-              "team": "Mercedes",
-              "confidence": "high",
-              "reasoning": "Season leader, recent winner and strongest consistency at Abu Dhabi."
-            },
-            {
-              "position": 2,
-              "driver": "George Russell",
-              "team": "Mercedes",
-              "confidence": "medium",
-              "reasoning": "Recent 2nd, historical Abu Dhabi podium form but bad luck at Qatar."
-            },
-            {
-              "position": 3,
               "driver": "Max Verstappen",
               "team": "Red Bull",
               "confidence": "high",
-              "reasoning": "Best Abu Dhabi history, championship second and strong recent wins."
+              "reasoning": "Historical Abu Dhabi dominance, practice P2, strong current form"
             },
             {
-              "position": 4,
-              "driver": "Oscar Piastri",
-              "team": "McLaren",
-              "confidence": "high",
-              "reasoning": "Recent 3rd, strong McLaren package and Abu Dhabi best P2."
-            },
-            {
-              "position": 5,
+              "position": 2,
               "driver": "Lando Norris",
               "team": "McLaren",
               "confidence": "high",
-              "reasoning": "Abu Dhabi winner, consistent top-5 and McLaren strong here."
+              "reasoning": "Practice fastest, Abu Dhabi history, strong McLaren form"
+            },
+            {
+              "position": 3,
+              "driver": "Kimi Antonelli",
+              "team": "Mercedes",
+              "confidence": "high",
+              "reasoning": "Championship leader, dominant consistency, strong Mercedes"
+            },
+            {
+              "position": 4,
+              "driver": "Charles Leclerc",
+              "team": "Ferrari",
+              "confidence": "medium",
+              "reasoning": "Abu Dhabi history, Ferrari form, but team conflict risk"
+            },
+            {
+              "position": 5,
+              "driver": "George Russell",
+              "team": "Mercedes",
+              "confidence": "medium",
+              "reasoning": "Strong Mercedes, Abu Dhabi history, recent consistency"
             },
             {
               "position": 6,
               "driver": "Lewis Hamilton",
               "team": "Ferrari",
               "confidence": "medium",
-              "reasoning": "Recent top-6, Ferrari competitive, but historical Abu Dhabi weaker."
+              "reasoning": "Strong season, Ferrari package, less Abu Dhabi pedigree"
             },
             {
               "position": 7,
-              "driver": "Charles Leclerc",
-              "team": "Ferrari",
+              "driver": "Oscar Piastri",
+              "team": "McLaren",
               "confidence": "medium",
-              "reasoning": "Strong Abu Dhabi record and Ferrari form, recent race slightly off."
+              "reasoning": "McLaren car, Abu Dhabi P2 history, solid recent form"
             },
             {
               "position": 8,
               "driver": "Isack Hadjar",
               "team": "Red Bull",
               "confidence": "medium",
-              "reasoning": "Recent 8th, 8th in standings and Red Bull second car can score."
+              "reasoning": "Red Bull car, consistent points, strong recent form"
             },
             {
               "position": 9,
               "driver": "Liam Lawson",
               "team": "Racing Bulls",
               "confidence": "medium",
-              "reasoning": "9th in standings, consistent mid-pack finisher and recent 9th."
+              "reasoning": "Best Racing Bulls car, frequent recent top-10 finishes"
             },
             {
               "position": 10,
               "driver": "Pierre Gasly",
               "team": "Alpine",
               "confidence": "low",
-              "reasoning": "10th in standings, recent P5 and Alpine mid-pack potential here."
+              "reasoning": "Top Alpine driver, recent street points, Abu Dhabi uncertain"
             }
           ],
           "race_name": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026",
           "podcast": {
             "path": "podcasts/2026-12-06_pre-practice.mp3",
-            "duration": 182,
-            "episode_title": "Abu Dhabi Decider",
-            "generated_at": "2026-12-03 17:27"
+            "duration": 275,
+            "episode_title": "Abu Dhabi Final Showdown",
+            "generated_at": "2026-12-04 22:36"
           }
         }
       },
