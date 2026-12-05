@@ -166,6 +166,84 @@
             "episode_title": "Abu Dhabi Final Showdown",
             "generated_at": "2026-12-04 22:36"
           }
+        },
+        "post-qualifying": {
+          "type": "post-qualifying",
+          "date": "2026-12-06",
+          "generated_at": "2026-12-05 20:02 ",
+          "predictions": [
+            {
+              "position": 1,
+              "driver": "Kimi Antonelli",
+              "team": "Mercedes-AMG PETRONAS F1 Team",
+              "confidence": "high",
+              "reasoning": "Championship leader, dominant form, P2 grid"
+            },
+            {
+              "position": 2,
+              "driver": "Isack Hadjar",
+              "team": "Oracle Red Bull Racing",
+              "confidence": "medium",
+              "reasoning": "Pole sitter, strong qualifying, Red Bull pace"
+            },
+            {
+              "position": 3,
+              "driver": "George Russell",
+              "team": "Mercedes-AMG PETRONAS F1 Team",
+              "confidence": "medium",
+              "reasoning": "P3 grid, strong Mercedes season, recent podiums"
+            },
+            {
+              "position": 4,
+              "driver": "Max Verstappen",
+              "team": "Oracle Red Bull Racing",
+              "confidence": "medium",
+              "reasoning": "Historical Abu Dhabi strength, P4 grid"
+            },
+            {
+              "position": 5,
+              "driver": "Charles Leclerc",
+              "team": "Scuderia Ferrari HP",
+              "confidence": "medium",
+              "reasoning": "Strong season, good Abu Dhabi history, P8 grid"
+            },
+            {
+              "position": 6,
+              "driver": "Oscar Piastri",
+              "team": "McLaren Mastercard F1 Team",
+              "confidence": "medium",
+              "reasoning": "P5 grid, recent podiums, solid form"
+            },
+            {
+              "position": 7,
+              "driver": "Lando Norris",
+              "team": "McLaren Mastercard F1 Team",
+              "confidence": "medium",
+              "reasoning": "Fast Friday, Abu Dhabi history, P7 grid"
+            },
+            {
+              "position": 8,
+              "driver": "Lewis Hamilton",
+              "team": "Scuderia Ferrari HP",
+              "confidence": "low",
+              "reasoning": "P6 grid, championship form, weak circuit history"
+            },
+            {
+              "position": 9,
+              "driver": "Liam Lawson",
+              "team": "Visa Cash App Racing Bulls F1 Team",
+              "confidence": "medium",
+              "reasoning": "P10 grid, consistent points, strong recent form"
+            },
+            {
+              "position": 10,
+              "driver": "Arvid Lindblad",
+              "team": "Visa Cash App Racing Bulls F1 Team",
+              "confidence": "medium",
+              "reasoning": "P9 grid, recent top-10 consistency"
+            }
+          ],
+          "race_name": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026"
         }
       },
       "standings": [
@@ -242,7 +320,8 @@
       ],
       "prediction_types": [
         "early",
-        "pre-practice"
+        "pre-practice",
+        "post-qualifying"
       ]
     },
     {
