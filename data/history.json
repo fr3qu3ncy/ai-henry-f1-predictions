@@ -243,7 +243,13 @@
               "reasoning": "P9 grid, recent top-10 consistency"
             }
           ],
-          "race_name": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026"
+          "race_name": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026",
+          "podcast": {
+            "path": "podcasts/2026-12-06_post-qualifying.mp3",
+            "duration": 187,
+            "episode_title": "Hadjar's Abu Dhabi Pole Party",
+            "generated_at": "2026-12-06 00:58"
+          }
         }
       },
       "standings": [
