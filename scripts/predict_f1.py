@@ -948,7 +948,10 @@ def detect_prediction_type():
             continue
         race = cat.get("next_race")
         if not race:
-            return "early"
+            # Schedule exists but has no upcoming F1 race (e.g. season over)
+            # — NOT a schedule-API failure (that's handled by the empty-schedule
+            # fallback above). Return "none" so the generator stays silent.
+            return "none"
         
         sessions = race.get("sessions", [])
         if not sessions:
@@ -3690,9 +3693,9 @@ def main():
         if schedule:
             for cat in schedule:
                 if cat["category"] == "f1":
-                    rn = cat.get("next_race", {}).get("name", "")
+                    rn = (cat.get("next_race") or {}).get("name", "")
                     check_slug = find_race_slug(rn)
-                    race_sessions = cat.get("next_race", {}).get("sessions", [])
+                    race_sessions = (cat.get("next_race") or {}).get("sessions", [])
                     break
         if not check_slug:
             print("SESSION_MISSING:no_race")
@@ -3793,7 +3796,7 @@ def main():
                 # F1DB lap times are lost but the grid is the primary signal.
                 # (Martin's rule, 2026-10-25: no-partial-data still applies
                 # when NEITHER source is available.)
-                race_name = next((c.get("next_race", {}).get("name", "") for c in (schedule or []) if c.get("category") == "f1"), "")
+                race_name = next(((c.get("next_race") or {}).get("name", "") for c in (schedule or []) if c.get("category") == "f1"), "")
                 grid = fetch_fia_starting_grid(race_name) if race_name else None
                 if grid and len(grid.get('grid', [])) >= 20:
                     print(f"SESSION_READY:post-qualifying (FIA grid fallback, F1DB qualifying missing: {','.join(missing)})")
@@ -4210,7 +4213,7 @@ def main():
     if schedule:
         for cat in schedule:
             if cat["category"] == "f1":
-                race = cat.get("next_race", {})
+                race = cat.get("next_race") or {}
                 race_name = race.get("name", "Unknown")
                 schedule_circuit_id = race.get("circuitId", "")
                 for s in race.get("sessions", []):
