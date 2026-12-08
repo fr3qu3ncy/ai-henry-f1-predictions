@@ -250,6 +250,84 @@
             "episode_title": "Hadjar's Abu Dhabi Pole Party",
             "generated_at": "2026-12-06 00:58"
           }
+        },
+        "pre-qualifying": {
+          "type": "pre-qualifying",
+          "date": "2026-12-06",
+          "generated_at": "2026-12-08 04:42 ",
+          "predictions": [
+            {
+              "position": 1,
+              "driver": "Max Verstappen",
+              "team": "Oracle Red Bull Racing",
+              "confidence": "high",
+              "reasoning": "Best at this circuit (avg 2.7), strong in all three practices, finale motivation"
+            },
+            {
+              "position": 2,
+              "driver": "Oscar Piastri",
+              "team": "McLaren Mastercard F1 Team",
+              "confidence": "high",
+              "reasoning": "McLaren fast all weekend, strong track record here (best P2)"
+            },
+            {
+              "position": 3,
+              "driver": "Kimi Antonelli",
+              "team": "Mercedes-AMG PETRONAS F1 Team",
+              "confidence": "high",
+              "reasoning": "Championship leader, most wins this season, consistent top 3 pace"
+            },
+            {
+              "position": 4,
+              "driver": "George Russell",
+              "team": "Mercedes-AMG PETRONAS F1 Team",
+              "confidence": "high",
+              "reasoning": "Excellent here historically, strong P2/P3 in practice sessions"
+            },
+            {
+              "position": 5,
+              "driver": "Lando Norris",
+              "team": "McLaren Mastercard F1 Team",
+              "confidence": "medium",
+              "reasoning": "Fastest in P2/P3 but erratic form late season"
+            },
+            {
+              "position": 6,
+              "driver": "Lewis Hamilton",
+              "team": "Scuderia Ferrari HP",
+              "confidence": "medium",
+              "reasoning": "Ferrari strong in FP1, consistent points finisher"
+            },
+            {
+              "position": 7,
+              "driver": "Charles Leclerc",
+              "team": "Scuderia Ferrari HP",
+              "confidence": "medium",
+              "reasoning": "Strong here (avg 3.0) but Ferrari intra-team friction risk"
+            },
+            {
+              "position": 8,
+              "driver": "Isack Hadjar",
+              "team": "Oracle Red Bull Racing",
+              "confidence": "medium",
+              "reasoning": "Solid Red Bull pace in all practices, frequent points"
+            },
+            {
+              "position": 9,
+              "driver": "Pierre Gasly",
+              "team": "BWT Alpine F1 Team",
+              "confidence": "low",
+              "reasoning": "Best of the rest, Alpine competitive, good here historically"
+            },
+            {
+              "position": 10,
+              "driver": "Oliver Bearman",
+              "team": "TGR Haas F1 Team",
+              "confidence": "low",
+              "reasoning": "Haas quick in practice, strong late-season points form"
+            }
+          ],
+          "race_name": "Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026"
         }
       },
       "standings": [
@@ -327,7 +405,8 @@
       "prediction_types": [
         "early",
         "pre-practice",
-        "post-qualifying"
+        "post-qualifying",
+        "pre-qualifying"
       ],
       "scores": {
         "post-qualifying": {
